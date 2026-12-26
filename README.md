@@ -10,9 +10,9 @@
 |---|---|---|---|---|---|
 | Commercial use | Yes | Yes | Yes | Yes, with conditions | No |
 | Modify and redistribute | Yes | Yes | Yes | Yes, with conditions | Yes, non-commercially |
-| Express patent licence | No | Yes | Yes | Not itemised | No |
+| Express patent licence | No | Yes (s. 3) | Yes (s. 3) | Not itemised | No, expressly excluded (s. 2(b)(2)) |
 | Use restrictions | None | None | Yes (Attachment A) | Yes (use policy) | Non-commercial only |
-| Terms to pass downstream | Notice | Licence and notices | Use restrictions (s. 4 and 5) | Copy of the agreement | Attribution and licence terms |
+| Terms to pass downstream | Copyright and permission notice | Licence, notices, statement of changes (s. 4) | Use restrictions (s. 4 and 5) | Copy of the agreement | Attribution (s. 3(a)), no added restrictions (s. 2(a)(5)) |
 | User threshold | No | No | No | 700 million a month (s. 2) | No |
 | OSI-approved open source | Yes | Yes | No | No | No |
 
@@ -36,7 +36,10 @@ The structure resembles Apache 2.0, with two differences:
 The licensor claims no rights in outputs, but the user is accountable for them (s. 6).
 
 ### Apache 2.0 or MIT?
-Apache 2.0 grants a patent licence, which ends if you bring a patent claim over the work. MIT is silent on patents. For business use, that is often the deciding point.
+Apache 2.0 grants an express patent licence (s. 3). That patent licence ends if you sue anyone claiming that the work infringes a patent. MIT does not mention patents. For business use, that is often the deciding point.
+
+### CC BY-NC 4.0: what "non-commercial" means
+The test is whether the use is primarily intended for or directed towards commercial advantage or monetary compensation (s. 1(i)). It looks at the use, not at who the user is. Patent and trade mark rights are not licensed (s. 2(b)(2)).
 
 ### Model licence and data rights
 A licence covers the weights. It does not guarantee that the training data was used lawfully. These are two separate checks.
